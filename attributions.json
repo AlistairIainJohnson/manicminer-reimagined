@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "project": "Manic Miner Reimagined",
+  "version": "1.0.0",
+  "description": "Record of original intellectual property, disassemblies, classical music sources, open-source tooling, audio, and 3D-to-2D art attributions. Personal non-commercial homage only.",
+  "attributions": [
+    {
+      "id": "manicminer_original_game",
+      "category": "Original Game Concept & Intellectual Property",
+      "name": "Manic Miner (1983)",
+      "creators": [
+        "Matthew Smith"
+      ],
+      "original_publisher": "Bug-Byte Software Ltd (later Software Projects Ltd)",
+      "platform": "Sinclair ZX Spectrum 48K",
+      "license": "Copyright © 1983 Matthew Smith / Bug-Byte Software Ltd. Used here strictly as a personal, non-commercial homage and technical reimagining.",
+      "usage_in_project": "20-cavern platformer structure, room layouts, jump arc physics, conveyor/crumbling floor mechanics, collectible items, escape portals, and guardian/boss concepts (Eugene, Kong Beast, Skylabs, Solar Power Generator, The Final Barrier).",
+      "source_or_url": "https://en.wikipedia.org/wiki/Manic_Miner"
+    },
+    {
+      "id": "skoolkit_manicminer_disassembly",
+      "category": "Research & Disassembly",
+      "name": "SkoolKit Manic Miner Disassembly",
+      "creators": [
+        "Richard Dymond (skoolkid)"
+      ],
+      "license": "Open Source / Educational Reference",
+      "usage_in_project": "Clean-room extraction of the 20 cavern definitions (45056-65535), Willy start positions, conveyor/item/portal/guardian metadata, and music note tables (33902, 34188) via tools/disassembly_pipeline/extract_manicminer_data.py.",
+      "source_or_url": "https://github.com/skoolkid/manicminer"
+    },
+    {
+      "id": "mmformat_specification",
+      "category": "Research & Data Format Specification",
+      "name": "Manic Miner Room-Format Specification",
+      "creators": [
+        "Andrew Broad",
+        "John Elliott"
+      ],
+      "license": "Educational Reference",
+      "usage_in_project": "Bit-level cavern record specification for 1024-byte room blocks, item lists, portal pointers, and guardian records.",
+      "source_or_url": "https://www.icemark.com/dataformats/manic/mmformat.htm"
+    },
+    {
+      "id": "strauss_blue_danube",
+      "category": "Music & Sound Design",
+      "name": "An der schönen blauen Donau (The Blue Danube), Op. 314",
+      "creators": [
+        "Johann Strauss II (1866)"
+      ],
+      "license": "Public Domain",
+      "usage_in_project": "Title screen orchestral Viennese waltz arrangement (assets/audio/music/blue_danube.wav).",
+      "source_or_url": "https://imslp.org/wiki/An_der_sch%C3%B6nen_blauen_Donau,_Op.314_(Strauss_Jr.,_Johann)"
+    },
+    {
+      "id": "grieg_mountain_king",
+      "category": "Music & Sound Design",
+      "name": "In the Hall of the Mountain King (Peer Gynt, Op. 23)",
+      "creators": [
+        "Edvard Grieg (1875)"
+      ],
+      "license": "Public Domain",
+      "usage_in_project": "Five dynamic in-game orchestral variations across cavern progression and low-air climax (assets/audio/music/mountain_king_var1..4.wav, mountain_king_climax.wav).",
+      "source_or_url": "https://imslp.org/wiki/Peer_Gynt,_Op.23_(Grieg,_Edvard)"
+    },
+    {
+      "id": "fluidsynth_and_soundfont",
+      "category": "Music & Sound Design",
+      "name": "FluidSynth & Orchestral SoundFont (MuseScore_General / GeneralUser GS)",
+      "creators": [
+        "FluidSynth Contributors",
+        "MuseScore / S. Christian Collins"
+      ],
+      "license": "LGPL-2.1+ (FluidSynth) / MIT or Permissive (SoundFont)",
+      "usage_in_project": "Offline multi-track MIDI-to-WAV orchestral score synthesis (tools/audio_pipeline/compose_score.py).",
+      "source_or_url": "https://www.fluidsynth.org/"
+    },
+    {
+      "id": "godot_engine",
+      "category": "Game Engine",
+      "name": "Godot Engine (v4.7.2 Standard)",
+      "creators": [
+        "Juan Linietsky",
+        "Ariel Manzur",
+        "Godot Engine Contributors"
+      ],
+      "license": "MIT License",
+      "license_url": "https://godotengine.org/license",
+      "usage_in_project": "Core 2D runtime engine, GDScript 2.0, 50 Hz physics tick, PointLight2D normal-mapped lighting, shaders, and WebGL2 export.",
+      "source_or_url": "https://godotengine.org/"
+    },
+    {
+      "id": "gut_testing_framework",
+      "category": "Testing Framework",
+      "name": "GUT (Godot Unit Test) v9.6.1",
+      "creators": [
+        "Tom 'Butch' Wesley"
+      ],
+      "license": "MIT License",
+      "usage_in_project": "Automated headless unit and simulation tests (tests/test_sim.gd).",
+      "source_or_url": "https://github.com/bitwes/Gut"
+    },
+    {
+      "id": "blender_3d_suite",
+      "category": "Offline 3D-to-2D Art Pipeline",
+      "name": "Blender (v5.3.0)",
+      "creators": [
+        "Blender Foundation"
+      ],
+      "license": "GNU GPL v3+",
+      "usage_in_project": "Headless EEVEE 3D-to-2D 4x supersampled cartoon sprite rendering for Miner Willy, themed cavern tiles, conveyors, items, portals, and guardians (tools/asset_pipeline/render_3d_sprites.py).",
+      "source_or_url": "https://www.blender.org/"
+    },
+    {
+      "id": "python_dsp_imaging",
+      "category": "Offline Tooling Libraries",
+      "name": "NumPy, SciPy, Pillow, Mido, JSONSchema & HTTPX",
+      "creators": [
+        "Python Open Source Contributors"
+      ],
+      "license": "BSD / MIT / HPND",
+      "usage_in_project": "Clean-room disassembly parsing, Sobel 2D normal map generation, MIDI arrangement, SFX synthesis, and JSON schema validation.",
+      "source_or_url": "https://pypi.org/"
+    }
+  ]
+}

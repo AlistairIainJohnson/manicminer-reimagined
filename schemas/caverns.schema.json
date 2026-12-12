@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Manic Miner Caverns",
+  "type": "object",
+  "required": ["version", "caverns"],
+  "properties": {
+    "version": { "type": "integer", "const": 1 },
+    "caverns": {
+      "type": "array",
+      "minItems": 20,
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "required": [
+          "index", "name", "biome", "border_color", "air_supply", "air_cells",
+          "game_clock", "willy_start", "conveyor", "portal", "items",
+          "horizontal_guardians", "vertical_guardians", "special", "grid"
+        ],
+        "properties": {
+          "index": { "type": "integer", "minimum": 0, "maximum": 19 },
+          "name": { "type": "string", "minLength": 1 },
+          "biome": { "type": "string" },
+          "border_color": { "type": "integer", "minimum": 0, "maximum": 7 },
+          "air_supply": { "type": "integer", "minimum": 37, "maximum": 63 },
+          "air_cells": { "type": "integer", "minimum": 1, "maximum": 27 },
+          "game_clock": { "type": "integer", "minimum": 1, "maximum": 255 },
+          "grid": {
+            "type": "array",
+            "minItems": 16,
+            "maxItems": 16,
+            "items": {
+              "type": "array",
+              "minItems": 32,
+              "maxItems": 32,
+              "items": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+# Reference repositories & clean-room disassembly cache
+reference/
+background/
+overview.md
+*.z80
+*.szx
+*.tzx
+*.tap
+*.sna
+
+# Godot 4
+.godot/
+*.import.bak
+export_presets.cfg.bak
+
+# Verification & build artifacts
+_verify/
+build/
+dist/
+*.tmp
+
+# Python / uv / audio cache
+tools/.venv/
+tools/audio_pipeline/.soundfonts/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS
+.DS_Store
